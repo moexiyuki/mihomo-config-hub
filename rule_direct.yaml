@@ -1,5 +1,5 @@
 # This is a direct connection routing table @ mihomo
-# Total lines: 156
+# Total lines: 155
 payload:
   - 'DOMAIN,safebrowsing.urlsec.qq.com'
   - 'DOMAIN,safebrowsing.googleapis.com'
@@ -47,7 +47,6 @@ payload:
   - 'DOMAIN-SUFFIX,csdn.net'
   - 'DOMAIN-SUFFIX,ctrip.com'
   - 'DOMAIN-SUFFIX,dgtle.com'
-  - 'DOMAIN-SUFFIX'
   - 'DOMAIN-SUFFIX,douban.com'
   - 'DOMAIN-SUFFIX,doubanio.com'
   - 'DOMAIN-SUFFIX,duokan.com'
